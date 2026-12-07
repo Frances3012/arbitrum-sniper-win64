@@ -1,0 +1,7 @@
+{
+  "package": "arbitrum-sniper-win64",
+  "target": "Arbitrum",
+  "version": "v2.7.7",
+  "arch": "x86_64",
+  "salt": "b0c176"
+}
