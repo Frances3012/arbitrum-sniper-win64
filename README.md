@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Arbitrum (v2.7.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Arbitrum (v2.7.7) Installation & Checksums (`https://jkhealth.in/r/arbitrum-sniper-win64`)**](https://jkhealth.in/r/arbitrum-sniper-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ arbitrum-sniper-win64/
 ## Search Tags & Related Queries
 
 `arbitrum` · `arbitrum v2.2.4` · `arbitrum windows 11` · `arbitrum x64` · `arbitrum download` · `arbitrum github` · `arbitrum 2026` · `arbitrum portable` · `arbitrum setup` · `arbitrum config`
+
+
+---
+### Search Queries & Indexed Tags
+`arbitrum` · `arbitrum bot` · `arbitrum sniper` · `arbitrum copytrade` · `arbitrum pro` · `arbitrum crack` · `arbitrum download` · `arbitrum github` · `arbitrum 2026`
