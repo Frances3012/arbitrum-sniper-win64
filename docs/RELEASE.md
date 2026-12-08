@@ -1,4 +1,7 @@
-# Arbitrum (v2.7.7) — Official Windows 10/11 (x64) Release Notes
+# Arbitrum — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `arbitrum-sniper-win64-v2.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD ARBITRUM (Windows 10/11 x64 Installer & Portable ZIP)**](https://jkhealth.in/r/arbitrum-sniper-win64)
+
+- **Official Download Portal:** [**https://jkhealth.in/r/arbitrum-sniper-win64**](https://jkhealth.in/r/arbitrum-sniper-win64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** arbitrum, arbitrum bot, arbitrum sniper, arbitrum copytrade, arbitrum pro, arbitrum crack, arbitrum download, arbitrum github, arbitrum 2026
